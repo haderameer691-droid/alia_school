@@ -75,3 +75,37 @@
 .pe-new svg.i{width:18px;height:18px;stroke-width:2.4}
 .pe-none{margin:0;padding:12px 10px;color:var(--text-muted);font-size:13.5px;text-align:center}
 @media (prefers-reduced-motion:reduce){.pe-dd-list{animation:none}.pe-dd-chev,.tr-sec .tr-ck,.tr-sec .tr-ck svg.i{transition:none}}
+/* Compact stepper in Subject page */
+.stepper.sm{height:32px;padding:0 3px;gap:2px}
+.stepper.sm button{width:26px;height:26px;font-size:16px}
+.stepper.sm span{min-width:22px;font-size:13.5px}
+
+/* Stacked print tables: Subject line 1, larger Teacher line 2 in the same cell */
+.pr-head .pr-sub{font-size:18px;font-weight:800;margin-top:3px;color:#000}
+.pr-table.stacked thead{border-bottom:2px solid #000}
+.pr-table.stacked thead th{height:30px;font-size:13.5px;font-weight:800;background:#e8e8e8;padding:4px 3px}
+.pr-table.stacked thead th .pr-tm{display:block;font-size:10px;font-weight:700;color:#1e3a66;margin-top:2px}
+.pr-table.stacked tbody th{font-size:15px;font-weight:800;border-left:2px solid #000}
+.pr-table.stacked td.pr-cell{height:76px;padding:5px 4px;vertical-align:middle;line-height:1.3}
+.pr-table.stacked .pr-s{display:block;font-size:16px;font-weight:800;color:#000;margin-bottom:4px}
+.pr-table.stacked .pr-t{display:block;font-size:15px;font-weight:700;color:#111!important;line-height:1.25}
+.pr-table.stacked .pr-offt{font-size:12.5px;color:#777;font-weight:600}
+
+/* Master stacked print table */
+.pr-table.mstack thead{border-bottom:2px solid #000}
+.pr-table.mstack thead th{font-size:11.5px;font-weight:800;height:26px;padding:3px 2px}
+.pr-table.mstack.mstack-t thead th.pr-mh{font-size:13px;font-weight:800}
+.pr-table.mstack th.vday{padding:0}
+.pr-table.mstack th.vday>span{display:inline-block;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-size:13px;font-weight:800}
+.pr-table.mstack th.vday-h{font-size:9px;padding:0}
+.pr-table.mstack th.per{font-size:10.5px;font-weight:700;background:#f5f5f5;padding:0 2px}
+.pr-table.mstack th.per-h{font-size:9.5px;padding:0 2px}
+.pr-table.mstack .ge{border-left:2px solid #000}
+.pr-table.mstack tr.day-start>*{border-top:2px solid #000}
+.pr-table.mstack td.pr-mcell{height:31px;padding:2px 3px;vertical-align:middle;line-height:1.2}
+.pr-table.mstack .pr-ms{display:block;font-size:11.5px;font-weight:800;color:#000;margin-bottom:2px}
+.pr-table.mstack .pr-mt{display:block;font-size:11px;font-weight:700;color:#111!important}
+.pr-table.mstack td.tmc{padding:0;background:#eef3fb}
+.pr-table.mstack td.tmc>span{white-space:nowrap;unicode-bidi:isolate;font-size:9.5px;font-weight:700;color:#1e3a66}
+.pr-table.mstack td.tmc.none>span{color:#9a9a9a}
+.pr-table.mstack th.tm-h{background:#dfe8f6;color:#1e3a66;font-size:10px;padding:0}
