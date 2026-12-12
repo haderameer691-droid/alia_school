@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>جدولي | برنامج جدول الحصص للمدارس العراقية</title>
+  <meta name="description" content="جدولي يُنشئ جدول الحصص الأسبوعي لمدرستك تلقائياً وبدون تضارب، حسب خطة وزارة التربية العراقية، مع الاحتياط وجدول الامتحانات والطباعة PDF وExcel.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:site_name" content="جدولي">
+  <meta property="og:title" content="جدولي | برنامج جدول الحصص للمدارس العراقية">
+  <meta property="og:description" content="جدول الحصص لمدرستك جاهز بدقائق، حسب خطة وزارة التربية العراقية.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b1424">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="جدولي">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preload" href="plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <!-- السكربتات تنزل من البداية وتشتغل بعد ما تكمل الصفحة (أخف وأسرع) -->
+  <script defer src="data.js"></script>
+  <script defer src="solver.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="cloud.js"></script>
+</head>
+<body>
+  <script src="t0.js"></script>
+
+  <!-- شاشة البداية -->
+  <div id="splash" aria-hidden="true">
+    <div class="sp-grid"></div>
+    <div class="sp-center">
+      <div class="sp-mark"><img src="icon-192.png" alt="جدولي"></div>
+      <div class="sp-title">جدولي</div>
+    </div>
+    <div class="sp-bar"><i></i></div>
+  </div>
+
+  <noscript><div class="nojs"><h1>جدولي</h1><p>برنامج يُنشئ جدول الحصص الأسبوعي للمدارس العراقية تلقائياً، حسب خطة وزارة التربية. يحتاج تشغيل JavaScript بالمتصفح.</p></div></noscript>
+
+  <!-- بوابة الدخول والحظر والاشتراك -->
+  <div id="gate" hidden></div>
+
+  <div class="app" hidden>
+    <header class="topbar" id="topbar"></header>
+    <main id="view" tabindex="-1"></main>
+    <nav class="tabbar" id="tabbar" aria-label="التنقل الرئيسي"></nav>
+  </div>
+  <div id="print-root" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
